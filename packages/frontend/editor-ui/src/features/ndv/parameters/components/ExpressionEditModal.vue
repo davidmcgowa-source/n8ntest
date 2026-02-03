@@ -112,7 +112,7 @@ watch(
 			const telemetryPayload = createExpressionTelemetryPayload(
 				segments.value,
 				props.modelValue.toString(),
-				workflowId.value,
+				workflowId.value ?? '',
 				ndvStore.pushRef,
 				ndvStore.activeNode?.type ?? '',
 			);
